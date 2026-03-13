@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495701534460",
+    "project_id": "tracking-a3f45",
+    "storage_bucket": "tracking-a3f45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495701534460:android:f3202f39b7b412f9b4d979",
+        "android_client_info": {
+          "package_name": "com.example.tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkyoOjjypkAztvRM84mIBrPW7eY9cloE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
